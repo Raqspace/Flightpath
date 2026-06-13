@@ -1,0 +1,9 @@
+.env
+__pycache__/
+.venv/
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Generated embedding cache (regenerate with cs_agent/precompute_embeddings.py)
+kb/embeddings.json
